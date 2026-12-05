@@ -29,7 +29,7 @@ Start with read-only checks, test in a lab, use the minimum required permissions
 | python -m unittest discover | Run a project's standard-library unittest suite. |
 | bash -n script.sh | Check Bash script syntax without running it. |
 | bash script.sh --help | Run a Bash utility's help option, if supported. |
-| pwsh -File .\\script.ps1 -? | Run a PowerShell script and request help, if it supports help. |
+| pwsh -File .\script.ps1 -? | Run a PowerShell script and request help, if it supports help. |
 | Get-Content README.md | Read project instructions in PowerShell. |
 
 Use only the commands that match the project's language and documented setup. Test against sample data or a lab system before pointing a script at real systems.
