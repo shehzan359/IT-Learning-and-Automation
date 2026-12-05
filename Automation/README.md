@@ -22,3 +22,17 @@ The script asked for a raise. Alex gave it a shorter runtime.
 - Gather basic device details for an inventory report.
 
 Start with read-only checks. Test with sample data, explain what the script will do, and ask before it changes or deletes anything. Never include passwords, tokens, or private user data in a script or report.
+
+
+## Practical scenarios
+
+- [disk space monitor](01-disk-space-monitor.md)
+- [failed sign in summary](02-failed-sign-in-summary.md)
+- [service health check](03-service-health-check.md)
+- [daily system health report](04-daily-system-health-report.md)
+- [sort test files by type](05-sort-test-files-by-type.md)
+- [approved website check](06-approved-website-check.md)
+- [outdated file review list](07-outdated-file-review-list.md)
+- [configuration validation](08-configuration-validation.md)
+- [missing backup report reminder](09-missing-backup-report-reminder.md)
+- [device inventory report](10-device-inventory-report.md)
