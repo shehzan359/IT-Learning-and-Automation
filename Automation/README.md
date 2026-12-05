@@ -36,3 +36,10 @@ Start with read-only checks. Test with sample data, explain what the script will
 - [configuration validation](Scenarios/08-configuration-validation.md)
 - [missing backup report reminder](Scenarios/09-missing-backup-report-reminder.md)
 - [device inventory report](Scenarios/10-device-inventory-report.md)
+
+
+## User management workflows
+
+- [User management overview](User-Management/README.md)
+- [Onboarding workflow](User-Management/onboarding-workflow.md)
+- [Offboarding workflow](User-Management/offboarding-workflow.md)
