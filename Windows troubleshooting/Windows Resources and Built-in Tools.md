@@ -48,7 +48,7 @@ Press **Win+R**, enter a shortcut, and press **Enter**. These open built-in util
 | `appwiz.cpl` | Programs and Features |
 | `ncpa.cpl` | Network Connections |
 | `mmsys.cpl` | Sound control panel |
-| `\%temp\%` | Current user's temporary files folder |
+| `%temp%` | Current user's temporary files folder |
 | `%appdata%` | Current user's roaming app data |
 | `%localappdata%` | Current user's local app data |
 
