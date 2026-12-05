@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-labelledby="title desc">
+<title id="title">User onboarding workflow</title>
+<desc id="desc">Validate an approved request, plan least-privilege access, review and approve, apply access on the start date, then verify and close the ticket.</desc>
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#64748b"/></marker>
+  <style>
+    .box{fill:#eff6ff;stroke:#2563eb;stroke-width:2}
+    .final{fill:#ecfdf5;stroke:#059669;stroke-width:2}
+    .line{stroke:#64748b;stroke-width:3;marker-end:url(#arrow)}
+    .label{font:600 16px system-ui,-apple-system,Segoe UI,sans-serif;fill:#0f172a;text-anchor:middle}
+    .small{font:13px system-ui,-apple-system,Segoe UI,sans-serif;fill:#475569;text-anchor:middle}
+    .title{font:700 22px system-ui,-apple-system,Segoe UI,sans-serif;fill:#0f172a}
+  </style>
+</defs>
+<rect width="1120" height="300" rx="18" fill="#f8fafc"/>
+<text x="32" y="38" class="title">Onboarding workflow</text>
+<g>
+  <rect class="box" x="25" y="90" width="150" height="112" rx="14"/>
+  <text x="100" y="125" class="label"><tspan x="100">Approved</tspan><tspan x="100" dy="21">request</tspan></text>
+  <text x="100" y="173" class="small">HR or service ticket</text>
+
+  <path class="line" d="M178 146 H203"/>
+  <rect class="box" x="210" y="90" width="150" height="112" rx="14"/>
+  <text x="285" y="125" class="label"><tspan x="285">Validate</tspan><tspan x="285" dy="21">identity and date</tspan></text>
+  <text x="285" y="173" class="small">Resolve missing details</text>
+
+  <path class="line" d="M363 146 H388"/>
+  <rect class="box" x="395" y="90" width="150" height="112" rx="14"/>
+  <text x="470" y="125" class="label"><tspan x="470">Prepare</tspan><tspan x="470" dy="21">access plan</tspan></text>
+  <text x="470" y="173" class="small">Role-based, least privilege</text>
+
+  <path class="line" d="M548 146 H573"/>
+  <rect class="box" x="580" y="90" width="150" height="112" rx="14"/>
+  <text x="655" y="125" class="label"><tspan x="655">Review and</tspan><tspan x="655" dy="21">approve</tspan></text>
+  <text x="655" y="173" class="small">Approve exceptions</text>
+
+  <path class="line" d="M733 146 H758"/>
+  <rect class="box" x="765" y="90" width="150" height="112" rx="14"/>
+  <text x="840" y="125" class="label"><tspan x="840">Apply at</tspan><tspan x="840" dy="21">start date</tspan></text>
+  <text x="840" y="173" class="small">Approved tools only</text>
+
+  <path class="line" d="M918 146 H943"/>
+  <rect class="final" x="950" y="90" width="150" height="112" rx="14"/>
+  <text x="1025" y="125" class="label"><tspan x="1025">Verify and</tspan><tspan x="1025" dy="21">close ticket</tspan></text>
+  <text x="1025" y="173" class="small">Record results and gaps</text>
+</g>
+<text x="32" y="252" class="small" text-anchor="start">If validation or approval fails, pause and route the request to its owner.</text>
+</svg>
