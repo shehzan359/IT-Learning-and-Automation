@@ -4,11 +4,11 @@ PowerShell helps IT administrators manage Windows systems and automate routine t
 
 > **Use care:** These examples change directory data. Confirm the target domain, account, and organizational unit (OU), and follow your organization's approval and change management process. Test in a lab first.
 
-## Topic folders
+## Topic guides
 
-- [DNS and Replication](DNS-and-Replication/README.md) — DNS resolution, domain controller discovery, and AD replication diagnostics.
-- [Security and Auditing](Security-and-Auditing/README.md) — privileged access reviews, audit checks, Windows LAPS governance, and security baselines.
-- [PowerShell Automation](PowerShell-Automation/README.md) — safe, scoped reports and automation patterns.
+- [DNS and Replication](DNS-and-Replication.md) — DNS resolution, domain controller discovery, and AD replication diagnostics.
+- [Security and Auditing](Security-and-Auditing.md) — privileged access reviews, audit checks, Windows LAPS governance, and security baselines.
+- [PowerShell Automation](PowerShell-Automation.md) — safe, scoped reports and automation patterns.
 
 ## 1. Prerequisites
 
