@@ -1,5 +1,7 @@
 # User offboarding workflow
 
+![Offboarding workflow diagram](offboarding-workflow.svg)
+
 ## Example report
 “Jordan left yesterday, but their account is still active and their manager needs the project files.” The team needs prompt access removal while preserving business data under policy.
 
