@@ -8,16 +8,16 @@ A quick reference for 25 useful commands in **Command Prompt** (`cmd.exe`). Exam
 |---|---|---|
 | `help` | Lists available commands or help for one command. | `help ipconfig` |
 | `cls` | Clears the visible Command Prompt screen. | `cls` |
-| `dir` | Lists files and folders in the current directory. | `dir C:\\Users` |
-| `cd` | Changes the current directory. | `cd /d C:\\Windows\\Temp` |
-| `mkdir` | Creates a directory. | `mkdir C:\\Temp\\Logs` |
-| `copy` | Copies one or more files. | `copy C:\\Temp\\notes.txt D:\\Backup\\` |
-| `robocopy` | Copies folders with retry and reporting options. Review source and destination carefully; avoid `/MIR` unless you intend deletions. | `robocopy C:\\Logs D:\\Logs *.log /E` |
-| `move` | Moves files or folders to another location. | `move C:\\Temp\\notes.txt D:\\Backup\\` |
-| `del` | Deletes files. Confirm the path and match before running. | `del C:\\Temp\\old.log` |
+| `dir` | Lists files and folders in the current directory. | `dir C:\Users` |
+| `cd` | Changes the current directory. | `cd /d C:\Windows\Temp` |
+| `mkdir` | Creates a directory. | `mkdir C:\Temp\Logs` |
+| `copy` | Copies one or more files. | `copy C:\Temp\notes.txt D:\Backup\` |
+| `robocopy` | Copies folders with retry and reporting options. Review source and destination carefully; avoid `/MIR` unless you intend deletions. | `robocopy C:\Logs D:\Logs *.log /E` |
+| `move` | Moves files or folders to another location. | `move C:\Temp\notes.txt D:\Backup\` |
+| `del` | Deletes files. Confirm the path and match before running. | `del C:\Temp\old.log` |
 | `ren` | Renames a file or folder. | `ren report-old.txt report.txt` |
-| `type` | Displays a text file in the console. | `type C:\\Temp\\error.txt` |
-| `findstr` | Searches text for a word or pattern. | `findstr /i "error" C:\\Temp\\app.log` |
+| `type` | Displays a text file in the console. | `type C:\Temp\error.txt` |
+| `findstr` | Searches text for a word or pattern. | `findstr /i "error" C:\Temp\app.log` |
 | `where` | Shows where a command or file is located in the search path. | `where notepad` |
 | `tasklist` | Lists running processes. | `tasklist /fi "imagename eq notepad.exe"` |
 | `taskkill` | Ends a process. Confirm the process name first; force termination can lose unsaved work. | `taskkill /im notepad.exe` |
