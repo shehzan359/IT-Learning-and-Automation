@@ -218,3 +218,11 @@ Get-ADUser -Filter * -Properties Department |
 - [Get-ADUser](https://learn.microsoft.com/powershell/module/activedirectory/get-aduser)
 - [New-ADUser](https://learn.microsoft.com/powershell/module/activedirectory/new-aduser)
 - [Active Directory Domain Services overview](https://learn.microsoft.com/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview)
+
+## Topic Guides
+
+- [User Management](AD-User-Management.md) — user creation, password resets, account unlocks, and status checks
+- [Group Management](AD-Group-Management.md) — security groups and membership
+- [Group Policy Guide](AD-GPO-Guide.md) — practical GPO creation, scoping, and verification
+- [Troubleshooting](AD-Troubleshooting.md) — DNS, domain join, and account issues
+- [Lab Setup](AD-Lab-Setup.md) — Windows Server and client VM lab setup
