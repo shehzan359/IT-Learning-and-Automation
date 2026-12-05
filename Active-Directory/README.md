@@ -121,6 +121,8 @@ Get-ADPrincipalGroupMembership -Identity "jsmith" |
 
 ## 4. Computer Management
 
+For the Windows Computer Management console, computer-account lifecycle, and endpoint troubleshooting steps, see the detailed [Computer Management guide](Computer-Management.md).
+
 ### Find a computer
 
 ```powershell
