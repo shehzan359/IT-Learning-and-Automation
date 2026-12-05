@@ -20,7 +20,7 @@ Practical PowerShell notes and scripts for Windows administration and IT support
 | Get-CimInstance Win32_OperatingSystem | Read operating-system information. |
 | Get-ChildItem -Path . | List files and folders in the current location. |
 | Test-Path .\config.json | Check whether a path exists. |
-| Get-Service | Where-Object Status -eq 'Running' | Filter pipeline objects to running services. |
+| Where-Object Status -eq 'Running' | Filter pipeline input to running services. |
 | Import-Module ActiveDirectory | Load the AD cmdlets when RSAT is installed and authorized. |
 | Get-ADUser -Identity 'jsmith' | Read one AD user when authorized and connected to the domain. |
 
