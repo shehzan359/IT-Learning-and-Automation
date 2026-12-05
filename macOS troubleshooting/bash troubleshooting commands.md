@@ -1,6 +1,6 @@
 # macOS Admin Troubleshooting Commands
 
-A field reference for IT administrators diagnosing common Mac hardware, storage, application, management, network, and power issues from Terminal. Each command is intended for inspection; examples use fictional or redacted output. Exact output varies by macOS version, hardware, and management configuration.
+A field reference for IT administrators diagnosing common Mac hardware, storage, application, management, network, and power issues from Terminal. Each of the 30 commands is intended for inspection; examples use fictional or redacted output. Exact output varies by macOS version, hardware, and management configuration.
 
 > **Before running commands:** Confirm the user's consent and follow your organization's support policy. Run as the logged-in user first; request admin elevation only when a specific approved task requires it. These commands can reveal usernames, serial numbers, IP addresses, installed software, and log contents. Redact sensitive values before sharing output. Do not paste passwords, recovery keys, or tokens into Terminal or tickets.
 
@@ -317,6 +317,177 @@ Now drawing from 'AC Power'
 ```
 
 **Use case:** Check whether a MacBook sees AC power and whether its battery is charging. This is a status snapshot, not a battery health diagnosis; use System Information or Apple diagnostics for hardware service decisions.
+
+## 21. `system_profiler SPDisplaysDataType` — inspect built-in and external displays
+
+**Command**
+```bash
+system_profiler SPDisplaysDataType
+```
+
+**Example output**
+```text
+Graphics/Displays:
+    Apple M1 Pro:
+      Chipset Model: Apple M1 Pro
+      Displays:
+        Color LCD:
+          Resolution: 3024 x 1964 Retina
+          Main Display: Yes
+```
+
+**Use case:** Confirm macOS detects a display and review reported resolution/refresh details when a monitor is blank, scaled incorrectly, or missing. Output may include display identifiers; redact them before sharing.
+
+## 22. `system_profiler SPUSBDataType` — inspect connected USB devices
+
+**Command**
+```bash
+system_profiler SPUSBDataType
+```
+
+**Example output**
+```text
+USB 3.1 Bus:
+    USB-C Digital AV Multiport Adapter:
+      Product ID: 0x1234
+      Vendor ID: 0x5678
+      Speed: Up to 10 Gb/s
+```
+
+**Use case:** Check whether a dock, USB accessory, or device is visible on the USB bus. If it is absent, test a known-good cable/port and bypass the dock; this output alone doesn't prove that the accessory works.
+
+## 23. `system_profiler SPAudioDataType` — inspect available audio devices
+
+**Command**
+```bash
+system_profiler SPAudioDataType
+```
+
+**Example output**
+```text
+Devices:
+    USB Headset:
+      Input Channels: 1
+      Manufacturer: Example
+      Output Channels: 2
+```
+
+**Use case:** Determine whether macOS enumerates a built-in, USB, or other audio device when troubleshooting missing microphone or speaker options. The app may still have a different device selected.
+
+## 24. `pmset -g assertions` — see what is preventing idle sleep
+
+**Command**
+```bash
+pmset -g assertions
+```
+
+**Example output**
+```text
+Assertion status system-wide:
+   PreventUserIdleSystemSleep    1
+Listed by owning process:
+   pid 512(ExampleApp): PreventUserIdleSystemSleep
+```
+
+**Use case:** Investigate a Mac that won't sleep or whose battery drains while idle. Assertions can be legitimate during presentations, backups, or active work; correlate the owning process with the user's activity before taking action.
+
+## 25. `scutil --proxy` — inspect current proxy settings
+
+**Command**
+```bash
+scutil --proxy
+```
+
+**Example output**
+```text
+<dictionary> {
+  HTTPEnable : 1
+  HTTPProxy : proxy.example.net
+  HTTPPort : 8080
+}
+```
+
+**Use case:** Check whether macOS has a proxy configured when some apps or websites cannot connect. Values may be supplied by MDM or a network service; don't change them without authorization. Redact internal proxy names before sharing.
+
+## 26. `ipconfig getifaddr` — read an interface's IPv4 address
+
+**Command**
+```bash
+ipconfig getifaddr en0
+```
+
+**Example output**
+```text
+192.0.2.25
+```
+
+**Use case:** Quickly see whether an interface has an IPv4 address when diagnosing connectivity. Confirm the interface name first with command 15; `en0` isn't guaranteed to be Wi-Fi. This command returns no address if that interface has no IPv4 address. Treat addresses as sensitive.
+
+## 27. `host` — test DNS resolution for a hostname
+
+**Command**
+```bash
+host intranet.example.com
+```
+
+**Example output**
+```text
+intranet.example.com has address 192.0.2.80
+```
+
+**Use case:** Determine whether the configured DNS service resolves a hostname. Use an organization-approved hostname; internal names and returned addresses should not be posted publicly. A successful lookup doesn't confirm that the destination service is reachable.
+
+## 28. `systemextensionsctl list` — review installed system extensions
+
+**Command**
+```bash
+systemextensionsctl list
+```
+
+**Example output**
+```text
+1 extension(s)
+--- com.vendor.endpoint (TeamID)
+    enabled    active    teamID    bundleID
+```
+
+**Use case:** Check whether a known security, networking, or device-management system extension appears enabled/active when its feature isn't working. Compare with your approved vendor/MDM inventory. Don't uninstall or alter extensions as a test.
+
+## 29. `codesign` — inspect an app's signing identity
+
+**Command**
+```bash
+codesign -dv --verbose=2 /Applications/Example.app 2>&1 | grep -E 'Identifier|Authority|TeamIdentifier'
+```
+
+**Example output**
+```text
+Identifier=com.example.app
+Authority=Developer ID Application: Example, Inc. (ABCDE12345)
+TeamIdentifier=ABCDE12345
+```
+
+**Use case:** Collect the signing identifier and authority while investigating an app install or launch warning. This displays signature metadata; it doesn't override Gatekeeper or establish that an app is approved. Install only organization-approved software.
+
+## 30. `tmutil status` — check whether a Time Machine backup is running
+
+**Command**
+```bash
+tmutil status
+```
+
+**Example output**
+```text
+Backup session status:
+{
+    ClientID = "com.apple.backupd";
+    Running = 0;
+}
+```
+
+**Use case:** Check whether a Time Machine backup session is currently active when backup activity is affecting performance or a backup appears stuck. Use Time Machine settings or the MDM/backup console to confirm the last successful backup; this status snapshot doesn't prove backup health.
+
+**Reference:** [Apple Support: Back up your Mac with Time Machine](https://support.apple.com/en-us/104984)
 
 ## Safe admin workflow
 
