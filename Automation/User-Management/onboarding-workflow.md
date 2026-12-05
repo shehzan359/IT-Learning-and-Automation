@@ -1,5 +1,7 @@
 # User onboarding workflow
 
+![Onboarding workflow diagram](onboarding-workflow.svg)
+
 ## Example report
 “A new analyst starts Monday. Their laptop is ready, but they cannot access email, the ticketing tool, or the team share.” The support team needs a consistent process that prevents both missing access and excessive permissions.
 
