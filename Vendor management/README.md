@@ -36,3 +36,6 @@ flowchart LR
 **Key sequence:** PR → approvals → vendor quote → PO → receiving and verification → CMDB/asset registration → configuration and assignment.
 
 **Terms:** A **PR (Purchase Requisition)** requests and authorizes a purchase internally. A **PO (Purchase Order)** is the formal order sent to the vendor after required approvals.
+
+
+![IT Equipment Procurement Workflow](it-equipment-procurement-workflow.png)
